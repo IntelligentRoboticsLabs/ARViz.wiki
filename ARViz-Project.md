@@ -1,1 +1,1 @@
-.
+ARViz project introduction and gently description.
