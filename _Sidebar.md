@@ -1,5 +1,5 @@
 **Intro to ARViz**
-- [Wiki Homepage]()
+- [Wiki Homepage](https://github.com/IntelligentRoboticsLabs/ARViz/wiki)
 - [What is ARViz](https://github.com/IntelligentRoboticsLabs/ARViz/wiki/ARViz-Project)
 
 **Installation**
