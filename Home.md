@@ -11,10 +11,9 @@
 
 <br/><br/><br/><br/><br/>
 
-```
+
 ROS-Industrial Quality-Assured Robot Software Components.
 
-The development of this project has received funding from the European Union’s Horizon 2020 
-research and innovation programme under the ROSIN project.
-```
+The development of this project has received funding from the European Union’s Horizon 2020  research and innovation programme under the ROSIN project.
+
 More information at <a href="http://rosin-project.eu">rosin-project.eu</a>
