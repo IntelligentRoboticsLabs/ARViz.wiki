@@ -5,14 +5,11 @@
 
 ***
 
-<div style="width: 100%; border: 1px solid red;">
-<img align="right" src="http://rosin-project.eu/wp-content/uploads/rosin_eu_flag.jpg" 
+<img align="left" src="http://rosin-project.eu/wp-content/uploads/rosin_eu_flag.jpg" 
     alt="eu_flag" height="100">
 
 <img align="right" src="http://rosin-project.eu/wp-content/uploads/rosin_ack_logo_wide.png" 
-    alt="rosin_logo" height="100">
-</div>
-
+    alt="rosin_logo" height="90">
 
 
 ROS-Industrial Quality-Assured Robot Software Components.
