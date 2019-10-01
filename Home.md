@@ -3,20 +3,18 @@
     alt="arviz_ftp_img" width="100%">
 </p>
 
-***
-
-<img align="left" src="http://rosin-project.eu/wp-content/uploads/rosin_eu_flag.jpg" 
-    alt="eu_flag" height="100">
-
-<img align="right" src="http://rosin-project.eu/wp-content/uploads/rosin_ack_logo_wide.png" 
+<img align="left" src="http://rosin-project.eu/wp-content/uploads/rosin_ack_logo_wide.png" 
     alt="rosin_logo" height="90">
 
+<img align="right" src="http://rosin-project.eu/wp-content/uploads/rosin_eu_flag.jpg" 
+    alt="eu_flag" height="100">
 
+<br/><br/><br/><br/><br/>
+
+```
 ROS-Industrial Quality-Assured Robot Software Components.
 
-The development of this project has received funding from the European Union’s Horizon 2020 research and innovation programme under the ROSIN project.
-
+The development of this project has received funding from the European Union’s Horizon 2020 research and innovation programme 
+under the ROSIN project.
+```
 More information at <a href="http://rosin-project.eu">rosin-project.eu</a>
-
-
-***
