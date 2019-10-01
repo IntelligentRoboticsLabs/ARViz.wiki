@@ -1,3 +1,5 @@
+## Project description
+
 ARViz project applies Augmented Reality (AR) in the debugging process and robot sensory and internal information monitoring. 
 
 Equipped with an AR device (i.e. Microsoft Hololens), the information of the robot can be seen over the real world with spatial meaning. 
