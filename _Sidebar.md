@@ -11,3 +11,5 @@
 - [Unity project structure](https://github.com/IntelligentRoboticsLabs/ARViz/wiki/Project-Structure)
 
 **Using ARViz**
+
+- [User interface](https://github.com/IntelligentRoboticsLabs/ARViz/wiki/UserInterface-example)
