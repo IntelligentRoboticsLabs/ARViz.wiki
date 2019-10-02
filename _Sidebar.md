@@ -4,7 +4,7 @@
 
 **Installation**
 
-- [Pre-requisites & installation](https://github.com/IntelligentRoboticsLabs/ARViz/wiki/Installation)
+- [ROS2 pre-requisites & installation](https://github.com/IntelligentRoboticsLabs/ARViz/wiki/Installation)
 
 **Development**
 
