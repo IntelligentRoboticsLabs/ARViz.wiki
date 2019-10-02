@@ -9,6 +9,7 @@
 **Development**
 
 - [Unity project structure](https://github.com/IntelligentRoboticsLabs/ARViz/wiki/Project-Structure)
+- [Marker detection mechanism](https://github.com/IntelligentRoboticsLabs/ARViz/wiki/Marker-detection)
 
 **Deployment**
 
