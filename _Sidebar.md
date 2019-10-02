@@ -5,6 +5,7 @@
 **Installation**
 
 - [Pre-requisites & installation](https://github.com/IntelligentRoboticsLabs/ARViz/wiki/Installation)
+- [Load projects on HoloLens](https://github.com/IntelligentRoboticsLabs/ARViz/wiki/Load-Project-on-HoloLens)
 
 **Development**
 
