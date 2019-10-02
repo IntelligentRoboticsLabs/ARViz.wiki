@@ -19,4 +19,4 @@
 
 **Using ARViz**
 
-- [User interface running](https://github.com/IntelligentRoboticsLabs/ARViz/wiki/User-interface-running)
+- [User interface running](https://github.com/IntelligentRoboticsLabs/ARViz/wiki/User-Interface-running)
