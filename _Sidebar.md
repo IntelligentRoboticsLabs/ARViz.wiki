@@ -9,9 +9,9 @@
 **Development**
 
 - [Unity project structure](https://github.com/IntelligentRoboticsLabs/ARViz/wiki/Project-Structure)
-- [UI - Marker detection Manager](https://github.com/IntelligentRoboticsLabs/ARViz/wiki/Marker-detection)
+- [UI - Detecting Manager](https://github.com/IntelligentRoboticsLabs/ARViz/wiki/User-Interface-marker-detection)
 - [UI - Settings Manager](https://github.com/IntelligentRoboticsLabs/ARViz/wiki/User-Interface-settings)
-- [UI - Renderer Manager]()
+- [UI - Rendering Manager]()
 
 **Deployment**
 
