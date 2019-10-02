@@ -5,11 +5,14 @@
 **Installation**
 
 - [Pre-requisites & installation](https://github.com/IntelligentRoboticsLabs/ARViz/wiki/Installation)
-- [Load projects on HoloLens](https://github.com/IntelligentRoboticsLabs/ARViz/wiki/Load-Project-on-HoloLens)
 
 **Development**
 
 - [Unity project structure](https://github.com/IntelligentRoboticsLabs/ARViz/wiki/Project-Structure)
+
+**Deployment**
+
+- [Load projects on HoloLens](https://github.com/IntelligentRoboticsLabs/ARViz/wiki/Load-Project-on-HoloLens)
 
 **Using ARViz**
 
