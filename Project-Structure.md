@@ -23,6 +23,8 @@ The `Audio` file here is used from Marker_Detector component as a signal to iden
 ### Plugins folder
 This folder should include the binary files generated on the ROS2-for-UWP compilation process (see [Pre-requisites & installation](https://github.com/IntelligentRoboticsLabs/ARViz/wiki/Installation)).
 
+This folder should also include the OpenCV DLL files that allow HoloLens to detect ArUco patterns.
+
 ### Prefabs folder
 `Prefabs` files here are used for some objects design.
 
