@@ -27,7 +27,9 @@ This prefab is used to represent each topic/service of the ROS2 system. It is co
 
 ## Topics Interaction Zone
 
-This prefab is composed of a coloured sphere and some components, including an attached script `TopicsGroupBehaviour.cs`, which manages the whole behaviour of this prefab (see more about this script [here]()).
+This prefab is composed of a coloured sphere and some components, including an attached script `TopicsGroupBehaviour.cs`, which manages the whole behaviour of this prefab (see more about this script [here](https://github.com/IntelligentRoboticsLabs/ARViz/wiki/ARViz-Scripts)).
+
+Roughly, this prefabs is used to represent an intuitive user interaction whit the system (topics/services elements, going forward, going back, etc).
 
 <p align="center"> 
 <figure>
@@ -37,7 +39,14 @@ This prefab is composed of a coloured sphere and some components, including an a
 </figure>
 </p>
 
+## Pose Arrow
+
+This prefab is composed of a quad with a Material of a red arrow image. It is used to easily instantiate a lot of them in PoseArray data visualization, managed by the `RendererPoseArray.cs`script (see more about this script [here](https://github.com/IntelligentRoboticsLabs/ARViz/wiki/ARViz-Scripts)).
+
 <p align="center"> 
-<img align="center" src="https://github.com/IntelligentRoboticsLabs/ARViz/blob/master/ARViz_ROS2/img/PoseArrow_prefab.png" 
-    alt="arviz_posearrow_prefab_img">
+<figure>
+<img src="https://github.com/IntelligentRoboticsLabs/ARViz/blob/master/ARViz_ROS2/img/PoseArrow_prefab.png" 
+    alt="arviz_posearrow_prefab_img"></br>
+<figcaption>Arrow used for PoseArray representation</figcaption>
+</figure>
 </p>
