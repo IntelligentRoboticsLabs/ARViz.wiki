@@ -1,23 +1,16 @@
 The Unity project main structure is the following:
 
-- Assets
-    - ARViz
-        - Audio
-        - Materials
-        - Plugins
-        - Prefabs
-        - Scenes
-        - Scripts
-        - Textures
-    - HoloToolkit
-        - ...
-    - ...
+<p> 
+<img align="center" src="https://github.com/IntelligentRoboticsLabs/ARViz/blob/master/ARViz_ROS2/img/Project_structure.png" 
+    alt="arviz_projectstructure_img">
+</p>
+
 
 ## ARViz sub-folders
 ### Audio folder
 The `Audio` file here is used from Marker_Detector component as a signal to identify when the system recognizes the calibration pattern (ArUco markers).
 
-### Material folder
+### Materials folder
 `Material` files here are used for some objects design.
 
 ### Plugins folder
