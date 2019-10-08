@@ -11,7 +11,7 @@
 - [Unity project structure](https://github.com/IntelligentRoboticsLabs/ARViz/wiki/Project-Structure)
 - [Scripts](https://github.com/IntelligentRoboticsLabs/ARViz/wiki/ARViz-Scripts)
 - [Prefabs](https://github.com/IntelligentRoboticsLabs/ARViz/wiki/ARViz-Prefabs)
-- [UI - Detecting Manager](https://github.com/IntelligentRoboticsLabs/ARViz/wiki/User-Interface-marker-detection)
+- [UI - Detector Manager](https://github.com/IntelligentRoboticsLabs/ARViz/wiki/User-Interface-marker-detection)
 - [UI - Settings Manager](https://github.com/IntelligentRoboticsLabs/ARViz/wiki/User-Interface-settings)
 - [UI - Rendering Manager](https://github.com/IntelligentRoboticsLabs/ARViz/wiki/User-Interface-rendering-manager)
 
