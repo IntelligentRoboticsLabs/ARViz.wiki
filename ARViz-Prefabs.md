@@ -71,7 +71,7 @@ These prefabs are objects for scenes configuration.
 
 ## Turtle Characters
 
-These prefabs are composed of a Turtle model and a TF gizmo (see above). They are used on `TF2ExampleTurtles` Scene in order to show an example use of ROS2 TFs in a Mixed Reality system.
+These prefabs are composed of a Turtle model and a TF gizmo (see above). They are used on `TF2ExampleTurtles` Scene in order to show an example use of ROS2 TFs in a Mixed Reality system. See a video demo [here](https://github.com/IntelligentRoboticsLabs/ARViz#tfs-performance-demonstration).
 
 <p align="center"> 
 <figure>
