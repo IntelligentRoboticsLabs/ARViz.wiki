@@ -58,8 +58,8 @@ This prefab is just a representation of a gizmo to visualize TF information as t
 <p align="center"> 
 <figure>
 <img src="https://github.com/IntelligentRoboticsLabs/ARViz/blob/master/ARViz_ROS2/img/TF_gizmo_prefab.png" 
-    alt="arviz_tfgizmo_prefab_img"></br>
-<figcaption>Arrow used for PoseArray representation</figcaption>
+    alt="arviz_tfgizmo_prefab_img">
+<figcaption> Arrow used for PoseArray representation </figcaption>
 </figure>
 </p>
 
