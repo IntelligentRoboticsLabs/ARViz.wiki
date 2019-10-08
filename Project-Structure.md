@@ -7,11 +7,17 @@ The Unity project main structure is the following:
 
 
 ## ARViz sub-folders
+### Animators folder
+The only `Animator` file here is used to animate the turtles in the ROS2 TFs use example.
+
 ### Audio folder
 The `Audio` file here is used from Marker_Detector component as a signal to identify when the system recognizes the calibration pattern (ArUco markers).
 
 ### Materials folder
 `Material` files here are used for some objects design.
+
+### Meshes
+The only `Mesh` file here is used for the turtles design in the ROS2 TFs use example.
 
 ### Plugins folder
 This folder should include the binary files generated on the ROS2-for-UWP compilation process (see [Pre-requisites & installation](https://github.com/IntelligentRoboticsLabs/ARViz/wiki/Installation)).
