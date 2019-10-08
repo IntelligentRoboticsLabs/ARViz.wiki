@@ -13,8 +13,8 @@ These scripts are responsible for data types visualization. Each script manages 
 
 <p align="center"> 
 <figure>
-<img align="center" src="https://github.com/IntelligentRoboticsLabs/ARViz/blob/master/ARViz_ROS2/img/Renderer_scripts_inspector.png" 
-    alt="arviz_topics_inspector_img"></br>
+<img src="https://github.com/IntelligentRoboticsLabs/ARViz/blob/master/ARViz_ROS2/img/Renderer_scripts_inspector.png" 
+    alt="arviz_topics_inspector_img">
 <figcaption>Unity inspector view of renderer topics scripts where topic names are entered</figcaption>
 </figure>
 </p>
