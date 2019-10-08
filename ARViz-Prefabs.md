@@ -62,3 +62,9 @@ This prefab is just a representation of a gizmo to visualize TF information as t
 <figcaption>Arrow used for PoseArray representation</figcaption>
 </figure>
 </p>
+
+## Managers
+
+These prefabs are objects for scenes configuration.
+- MarkerDetectorManager: set the configuration for pattern detection process. See more about this process [here](https://github.com/IntelligentRoboticsLabs/ARViz/wiki/User-Interface-marker-detection).
+- SceneManager: set the configuration for User Interface scene. Get more info about User Interface settings [here](https://github.com/IntelligentRoboticsLabs/ARViz/wiki/User-Interface-settings).
