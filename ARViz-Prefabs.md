@@ -68,3 +68,20 @@ This prefab is just a representation of a gizmo to visualize TF information as t
 These prefabs are objects for scenes configuration.
 - MarkerDetectorManager: set the configuration for pattern detection process. See more about this process [here](https://github.com/IntelligentRoboticsLabs/ARViz/wiki/User-Interface-marker-detection).
 - SceneManager: set the configuration for User Interface scene. Get more info about User Interface settings [here](https://github.com/IntelligentRoboticsLabs/ARViz/wiki/User-Interface-settings).
+
+## Turtle Characters
+
+These prefabs are composed of a Turtle model and a TF gizmo (see above). They are used on `TF2ExampleTurtles` Scene in order to show an example use of ROS2 TFs in a Mixed Reality system.
+
+<p align="center"> 
+<figure>
+<img src="https://github.com/IntelligentRoboticsLabs/ARViz/blob/master/ARViz_ROS2/img/TurtleCharacter1_prefab.png" 
+    alt="arviz_turtle1_prefab_img">
+<img src="https://github.com/IntelligentRoboticsLabs/ARViz/blob/master/ARViz_ROS2/img/TurtleCharacter2_prefab.png" 
+    alt="arviz_turtle2_prefab_img">
+<figcaption>Turtle characters prefabs for ROS2 TFs demo</figcaption>
+</figure>
+</p>
+
+
+
