@@ -33,5 +33,8 @@ Several `Scene` files created to form different scenarios.
 ### Scripts folder
 `Script` files here are used to manage and program every behavior. They are organized in different sub-folders corresponding to the scene in which they are used.
 
+### Tests folder
+This folder contains Scripts and Scenes sub-folders, in which some basic scripts and scenes were developed to test some of the project functionalities in an unitary way.
+
 ### Textures folder
 Texture files here are images used to apply different textures to some objects. Here is also present a `Markers` subfolder containing several ArUco generated images.
